@@ -501,7 +501,8 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
 .store-btn svg { width: 26px; height: 26px; fill: currentColor; flex: none; }
 .store-btn small { display: block; font-size: 11px; letter-spacing: .02em; opacity: .8; }
 .store-btn strong { display: block; font-size: 17px; font-weight: 600; }
-.store-btn[aria-disabled="true"] { opacity: .6; cursor: default; }
+.store-btn:hover { text-decoration: none; opacity: .88; }
+.store-btn:active { transform: translateY(1px); }
 @media (prefers-color-scheme: dark) { .store-btn { background: var(--surface-alt, #182129); color: var(--ink); } }
 
 
