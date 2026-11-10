@@ -79,13 +79,19 @@
       <ul class="gallery">
         <li>
           <figure>
+            <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/logging-dark.webp"><img src="assets/shots/logging-light.webp" width="560" height="1218" alt="Logging a workout: the exercise card shows the exercise&rsquo;s cut-out figure with its target and the sets done so far. Below it, each set is one line with the previous result, the weight, the reps and the Difficulty, the row being filled in is tinted, and a bar above the keyboard reads &lsaquo; &minus; bar + &#10003;." loading="lazy" decoding="async"></picture></div>
+            <figcaption>Logging: one line per set</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
             <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/today-dark.webp"><img src="assets/shots/today-light.webp" width="560" height="1218" alt="The Today screen: the planned Push A workout with a Start Push A button, six exercises with their sets, reps and difficulty, and Cinder at level 6 in the corner." loading="lazy" decoding="async"></picture></div>
             <figcaption>Today: the planned workout</figcaption>
           </figure>
         </li>
         <li>
           <figure>
-            <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/library-exercises-dark.webp"><img src="assets/shots/library-exercises-light.webp" width="560" height="1218" alt="The Library screen with the exercise list open, showing built-in chest exercises with demo thumbnails, the muscles each one works and a one-line note." loading="lazy" decoding="async"></picture></div>
+            <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/library-exercises-dark.webp"><img src="assets/shots/library-exercises-light.webp" width="560" height="1218" alt="The Library screen with the exercise list open, showing built-in chest exercises, each with a cut-out figure of the movement on the app&rsquo;s own background, the muscles it works and a one-line note." loading="lazy" decoding="async"></picture></div>
             <figcaption>Library: the exercises</figcaption>
           </figure>
         </li>
@@ -192,7 +198,7 @@
         <li class="card">
           <span class="tag tag-choice">Only if you send it</span>
           <h3>Backups, spreadsheets and sharing</h3>
-          <p>The app saves backups inside itself, on your phone. You can also make a spreadsheet of your log, share a routine you made, or share a progress card. You choose where a shared file goes, for example email or AirDrop. Your phone&rsquo;s own backup service may keep a copy of the app&rsquo;s data too.</p>
+          <p>The app saves backups inside itself, on your phone, and deleting the app deletes them. You can also share a backup as a file, make a spreadsheet of your log, share a routine you made, or share a progress card. You choose where a shared file goes, for example email or AirDrop. Your phone&rsquo;s own backup service may keep a copy of the app&rsquo;s data too.</p>
         </li>
       </ul>
       <p class="plain-note">
@@ -217,18 +223,21 @@
             <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9l2 2 4-4M8 15.5h8"/></svg></span>
             <div>
               <h3>Log a workout</h3>
-              <p>Tick off each set as you go. The app keeps count.</p>
+              <p>One line per set. Fill it in, tick it, and the next set is ready.</p>
             </div>
           </div>
           <details>
             <summary>In detail</summary>
             <ul class="detail-list">
               <li>Each set records the weight and the reps. You can also give it a Difficulty from 5 to 10, in half steps. It is optional. The app suggests your previous rating or the routine&rsquo;s target when it has one; otherwise it starts at 8.</li>
+              <li>Each set is one line: the set, last time&rsquo;s result, the weight, the reps and the Difficulty. The row you are on is tinted. A bar above the keyboard moves between the boxes, steps the value with &minus; and +, and its &#10003; logs the set and moves on to the next one. Correct a logged set in the same line. The larger classic rows are a switch in Settings.</li>
+              <li>Each exercise card shows the exercise&rsquo;s figure, its target sets, reps and Difficulty, and how many sets you have done.</li>
               <li>Ticking a set starts a rest timer. It aims for 90 seconds on big lifts and 60 on single-muscle moves. You can change it.</li>
               <li>Mark a set as a warm-up. It stays in your log but never counts toward records.</li>
               <li>For runs, rides, rows, swims and walks, log the time and distance. The app shows your pace, and keeps your longest distance and fastest pace. Difficulty uses cardio words here, from light to all-out.</li>
-              <li>Nothing planned today? Quick Start begins any routine.</li>
-              <li>On iPhone, your workout shows on the Lock Screen and in the Dynamic Island. On iOS 17 or later you can log the set, skip a rest or add 30 seconds from there.</li>
+              <li>Every exercise logs the measure that fits it: holds in seconds, carries in metres, assisted exercises by the help you used, and one-arm or one-leg moves side by side.</li>
+              <li>Nothing planned today? Quick Start begins any routine. Each one shows a figure of the muscles it works.</li>
+              <li>On iPhone, your workout shows on the Lock Screen and in the Dynamic Island, with the exercise&rsquo;s figure, a dial for the rest and your sets as 2/4. On iOS 17 or later you can log the set, skip a rest or add 30 seconds from there.</li>
               <li>When a rest ends with your phone locked, you get an alert. On iPhone it stays quiet if the ring/silent switch is on silent. If you like, the app can also say it out loud.</li>
             </ul>
           </details>
@@ -248,6 +257,7 @@
               <li>A small celebration when you set a personal record, in lifting or cardio, or reach a streak milestone.</li>
               <li>Seasonal looks for eleven festivals and observances in the year, such as Pride, Diwali and Christmas. Only for the ones you tick.</li>
               <li>Optional reminders for a weekly weigh-in and the weekly check-in, and a note after two weeks without a workout.</li>
+              <li>The app follows your phone&rsquo;s light or dark setting. You can choose Light or Dark instead in Settings.</li>
               <li>A built-in glossary explains the terms the app uses.</li>
               <li>It all works without internet.</li>
             </ul>
@@ -297,9 +307,10 @@
               <summary>In detail</summary>
               <ul class="detail-list">
                 <li>Every built-in exercise has a looping demo clip. The clips are inside the app, so they play without internet.</li>
+                <li>In the Library and the exercise picker, each exercise shows a cut-out figure of the movement on the app&rsquo;s own background.</li>
                 <li>A body figure shows which muscles each exercise works.</li>
                 <li>Each exercise is marked Compound, Isolation or Cardio.</li>
-                <li>Search the Library for exercises, routines and programs in one box.</li>
+                <li>Search the Library for exercises, routines and programs in one box. Exercises and workouts that mainly work the muscle you typed come first, and a word like &ldquo;legs&rdquo; finds every exercise for that part of the body.</li>
                 <li>Use the built-in routines and programs, or copy one and make it your own.</li>
                 <li>Add your own exercises and routines.</li>
                 <li>Share a routine or program you made with a friend as a small file. It holds the names you typed, the exercises and their order, the sets, reps or cardio minutes, the Difficulty, and for a program the planned weekdays. Your own exercises travel with their names and muscle groups. Your logged workouts are left out.</li>
@@ -307,7 +318,7 @@
             </details>
           </div>
           <figure class="shot-side shot-phone">
-            <div class="frame"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/library-routines-dark.webp"><img src="assets/shots/library-routines-light.webp" width="560" height="1218" alt="The Library&rsquo;s Routines list with 91 built-in routines, each with a small muscle figure." loading="lazy" decoding="async"></picture></div>
+            <div class="frame"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/library-routines-dark.webp"><img src="assets/shots/library-routines-light.webp" width="560" height="1218" alt="The Library&rsquo;s Routines list with 91 built-in routines, each row led by a small figure of the muscles the routine works, on the app&rsquo;s own background." loading="lazy" decoding="async"></picture></div>
             <figcaption>Library: built-in routines</figcaption>
           </figure>
         </li>
@@ -354,9 +365,10 @@
             <details open>
               <summary>In detail</summary>
               <ul class="detail-list">
-                <li>The app backs itself up a few seconds after you log or change a set. It keeps the last 7 backups inside the app, where the Files app does not show them.</li>
+                <li>The app backs itself up a few seconds after you log or change a set. It keeps the last 7 backups inside the app, where the Files app does not show them. Deleting the app deletes them too.</li>
+                <li>Share a backup sends your whole log as one file to Files, iCloud Drive, Mail or AirDrop. Open that file with GymTracker, or pick it under Settings &rsaquo; Data &rsaquo; Restore, to bring everything back, even after deleting the app.</li>
                 <li>Tap Back up now in Settings whenever you like.</li>
-                <li>Restore replaces GymTracker&rsquo;s current data with a backup. It saves a rescue copy of what was there first.</li>
+                <li>Restore replaces GymTracker&rsquo;s current data with a backup or a backup file. It saves a rescue copy of what was there first.</li>
                 <li>Export a spreadsheet of everything you have logged. Email it, or save it to Files.</li>
                 <li>Import a spreadsheet the app made, on this phone or a new one. It adds new workouts, sets, weigh-ins and your own exercises and routines. The spreadsheet also holds goals, programs, the calendar, your profile and settings, but importing it does not restore them.</li>
                 <li>On iPhone, connect Apple Health if you want to, and disconnect it at any time.</li>
@@ -364,7 +376,7 @@
             </details>
           </div>
           <figure class="shot-side shot-phone">
-            <div class="frame"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/settings-data-dark.webp"><img src="assets/shots/settings-data-light.webp" width="560" height="1218" alt="Settings, Data: Back up now, Export and Import a spreadsheet, Restore and Reset all data." loading="lazy" decoding="async"></picture></div>
+            <div class="frame"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/settings-data-dark.webp"><img src="assets/shots/settings-data-light.webp" width="560" height="1218" alt="Settings, Data: Back up now, Share a backup, Export and Import a spreadsheet, Restore and Reset all data." loading="lazy" decoding="async"></picture></div>
             <figcaption>Settings: Data</figcaption>
           </figure>
         </li>
@@ -416,7 +428,7 @@
         </details>
         <details>
           <summary>Where is my data kept?</summary>
-          <p>On your phone. We never receive your workout database. If you turn on crash reports, we receive technical reports through Sentry. Your phone&rsquo;s own backup may keep a copy of the app&rsquo;s data. Files leave your phone only when you export a spreadsheet or share a routine or a progress card.</p>
+          <p>On your phone. We never receive your workout database. If you turn on crash reports, we receive technical reports through Sentry. Your phone&rsquo;s own backup may keep a copy of the app&rsquo;s data. Files leave your phone only when you share a backup, export a spreadsheet, or share a routine or a progress card.</p>
         </details>
         <details>
           <summary>Does it work without internet?</summary>
@@ -428,7 +440,7 @@
         </details>
         <details>
           <summary>What if I lose my phone, or get a new one?</summary>
-          <p>We cannot get your data back for you, because we never have it. Your phone&rsquo;s own backup includes the app&rsquo;s data. To keep a copy somewhere else, export a spreadsheet. On a new phone, import that spreadsheet to bring back your workouts and weigh-ins. The spreadsheet holds your goals, programs and settings too, but importing does not restore them.</p>
+          <p>We cannot get your data back for you, because we never have it. Your phone&rsquo;s own backup includes the app&rsquo;s data. The backups inside the app are deleted with the app. To keep a copy somewhere else, share a backup to Files, iCloud Drive or Mail. On a new phone, open that file with GymTracker to bring everything back. You can also export a spreadsheet and import it to bring back your workouts and weigh-ins, but importing does not restore your goals, programs or settings.</p>
         </details>
         <details>
           <summary>Is it medical advice?</summary>
