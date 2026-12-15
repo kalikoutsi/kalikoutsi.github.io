@@ -872,3 +872,9 @@ summary:hover { color: var(--accent-hover); }
   }
   .app-card:hover, .roster li:hover, .app-card:hover .peek, .app-card:hover .go svg { transform: none; }
 }
+
+/* Comparison pages: a plain table that scrolls sideways on a narrow screen. */
+.compare { width: 100%; border-collapse: collapse; margin-top: var(--s3); font-size: var(--t-sm); display: block; overflow-x: auto; }
+.compare th, .compare td { text-align: left; vertical-align: top; padding: var(--s2) var(--s2); border-top: 1px solid var(--line); min-width: 9rem; }
+.compare thead th { border-top: 0; color: var(--ink-3); font-family: var(--font-mono); font-size: var(--t-xs); text-transform: uppercase; letter-spacing: 0.06em; }
+.compare tbody th { color: var(--ink-2); font-weight: 600; min-width: 7rem; }
