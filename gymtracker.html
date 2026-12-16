@@ -9,479 +9,128 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" type="image/png" href="gymtracker-icon.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="grolift.css">
 </head>
 <body class="app">
-
 <a class="skip-link" href="#main">Skip to content</a>
-
 <header class="site-header">
-  <div class="wrap">
+  <div class="wrap gl-header">
     <a class="wordmark" href="index.html">Kalikoutsi</a>
+    <nav aria-label="Page sections"><a href="#companion">Companions</a><a href="#screens">The app</a><a href="#download">Get GroLift <span aria-hidden="true">↗</span></a></nav>
   </div>
 </header>
-
 <main id="main">
-
-  <!-- 1. The first screen: what it is, who it is for, what it does not do. -->
-  <section class="app-hero" aria-labelledby="app-title">
-    <div class="wrap">
-      <div class="app-hero-grid">
-        <div>
-          <img class="app-icon rise" src="gymtracker-icon.png" width="256" height="256" alt="GroLift app icon">
-          <h1 id="app-title" class="rise" style="--i:1">GroLift</h1>
-          <p class="lede rise" style="--i:2">
-            A workout log for iPhone, iPad and Android. Log your sets, plan your weeks and see your progress.
-            Everything you enter stays on your phone.
-          </p>
-          <p class="status rise" style="--i:3">GroLift: Gym &amp; Workout Tracker &middot; For iPhone, iPad and Android &middot; Formerly GymTracker</p>
-          <div class="store-buttons rise" style="--i:4" aria-label="Where to get GroLift">
-            <a class="store-btn" href="https://apps.apple.com/app/id6825001977"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.7c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.5 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5.6-.8 1.1-1.8 1.4-2.8-3-1.1-3-5.4 0-6zM13.9 5.3c.7-.8 1.1-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
-            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.kalikoutsi.gymtracker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.3 2.4 14.1 12l-9.8 9.6A1.6 1.6 0 0 1 4 20.4V3.6c0-.5.1-.9.3-1.2zm1.3-.6c.4 0 .8.1 1.2.3l11.6 6.6-2.9 2.8L5.6 1.8zM18 9.5l2.9 1.6c1 .6 1 1.4 0 2L18 14.6 15.2 12 18 9.5zm-.6 6 .1-.1-2.9-2.8-9.9 9.6c.4.2.8.3 1.2.3l11.5-6.6z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+  <section class="gl-hero" id="download" aria-labelledby="app-title">
+    <div class="wrap gl-hero-grid">
+      <div class="gl-hero-copy gl-enter">
+        <p class="gl-brand"><img src="gymtracker-icon.png" width="256" height="256" alt=""><span>GroLift<small>Formerly GymTracker</small></span></p>
+        <h1 id="app-title">Log your training.<br><em>Grow a companion.</em></h1>
+        <p class="gl-lede">A private workout log for iPhone, iPad and Android.</p>
+        <div class="store-buttons" aria-label="Where to get GroLift">
+            <a class="store-btn" href="https://apps.apple.com/gb/app/apple-store/id6825001977?pt=129619472&ct=site-app&mt=8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.7c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.5 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5.6-.8 1.1-1.8 1.4-2.8-3-1.1-3-5.4 0-6zM13.9 5.3c.7-.8 1.1-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+            <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.kalikoutsi.gymtracker&referrer=utm_source%3Dkalikoutsi.com%26utm_campaign%3Dsite-app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.3 2.4 14.1 12l-9.8 9.6A1.6 1.6 0 0 1 4 20.4V3.6c0-.5.1-.9.3-1.2zm1.3-.6c.4 0 .8.1 1.2.3l11.6 6.6-2.9 2.8L5.6 1.8zM18 9.5l2.9 1.6c1 .6 1 1.4 0 2L18 14.6 15.2 12 18 9.5zm-.6 6 .1-.1-2.9-2.8-9.9 9.6c.4.2.8.3 1.2.3l11.5-6.6z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
           </div>
-          <p class="cta-note rise" style="--i:5">Free. Launch offer: install it now and it stays free for you for good. Needs iOS or iPadOS 16.4 or later, or Android 7.0 or later.</p>
-        </div>
-
-        <aside class="glance card rise" style="--i:3" aria-labelledby="glance-title">
-          <h2 id="glance-title">At a glance</h2>
-          <dl>
-            <div>
-              <dt>What it is</dt>
-              <dd>An app to log your gym workouts, plan your training and see how it adds up.</dd>
-            </div>
-            <div>
-              <dt>Who it is for</dt>
-              <dd>Anyone who lifts weights, does cardio, or both. At a gym, at home or on the road. New or experienced.</dd>
-            </div>
-            <div>
-              <dt>Where your data lives</dt>
-              <dd>On your phone. There is no account and no server.</dd>
-            </div>
-            <div>
-              <dt>What it does not do</dt>
-              <dd>No ads. No tracking. No social feed. No food diary. It does not give medical advice.</dd>
-            </div>
-            <div>
-              <dt>What it costs</dt>
-              <dd>Nothing. Launch offer: GroLift is free. Install it now and it stays free for you for good, with no subscription and no trial. A later version will bring back the subscription for new installs only.</dd>
-            </div>
-          </dl>
-        </aside>
+        <p class="gl-offer"><strong>Free now. Free for you for good.</strong>Launch offer: install now, with no subscription or trial.</p>
       </div>
+      <figure class="gl-hero-art gl-enter">
+        <span class="gl-orbit" aria-hidden="true"></span>
+        <img class="gl-cinder-grown" src="assets/creatures/emberfox/s15-idle.webp" width="420" height="630" alt="Cinder at level 15: an armoured fox with large turquoise flame tails." fetchpriority="high" decoding="async">
+        <img class="gl-cinder-small" src="assets/creatures/emberfox/s1-idle.webp" width="420" height="630" alt="Cinder at level 1: a small fox with a single flame tail." decoding="async">
+        <figcaption><span>Cinder</span> Level 1 <span aria-hidden="true">↗</span> Level 15</figcaption>
+      </figure>
+    </div>
+    <ul class="wrap gl-trust" aria-label="Privacy at a glance"><li>No account</li><li>No ads or tracking</li><li>Works fully offline</li></ul>
+  </section>
+
+  <section class="gl-section" id="companion" aria-labelledby="companion-title">
+    <div class="wrap">
+      <div class="gl-section-head">
+        <div><p class="gl-eyebrow">Your companion</p><h2 id="companion-title">Training days.<br>Fifteen levels.</h2></div>
+        <p>It earns XP on the days you train.<br>Your weight, the weight you lift and how you look never change it.</p>
+      </div>
+      <ol class="gl-evolution" aria-label="Cinder at four of its fifteen levels" tabindex="0"><li><img src="assets/creatures/emberfox/s1-idle.webp" width="420" height="630" alt="Small orange fox with one turquoise flame tail." loading="lazy" decoding="async"><span>Level <b>01</b></span></li>
+<li><img src="assets/creatures/emberfox/s5-idle.webp" width="420" height="630" alt="Cinder with shoulder armour and several turquoise tails." loading="lazy" decoding="async"><span>Level <b>05</b></span></li>
+<li><img src="assets/creatures/emberfox/s10-idle.webp" width="420" height="630" alt="Cinder with turquoise chest plates and pointed tails." loading="lazy" decoding="async"><span>Level <b>10</b></span></li>
+<li><img src="assets/creatures/emberfox/s15-idle.webp" width="420" height="630" alt="Cinder in armour, surrounded by large turquoise flame tails." loading="lazy" decoding="async"><span>Level <b>15</b></span></li></ol>
+      <dl class="gl-xp"><div><dt>10 XP</dt><dd>Each training day</dd></div><div><dt>Up to 5 more</dt><dd>From hard sets or hard cardio</dd></div><div><dt>600 XP</dt><dd>To reach level 15</dd></div></dl>
     </div>
   </section>
 
-  <!-- 2. Screens from the app: Simulator captures with sample data. Light or dark follows the viewer's setting. -->
-  <section class="section" id="screens" aria-labelledby="screens-title">
+  <section class="gl-companions" aria-labelledby="roster-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="screens-title">Screens</h2>
-        <p>From the app, filled with sample training data.</p>
+      <div class="gl-section-head">
+        <div><p class="gl-eyebrow">All eleven · Level 15</p><h2 id="roster-title">Pick your companion.</h2></div>
+        <p>Switch any time.<br>The one you leave keeps its level.</p>
       </div>
-      <ul class="gallery">
-        <li>
-          <figure>
-            <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/logging-dark.webp"><img src="assets/shots/logging-light.webp" width="560" height="1218" alt="Logging a workout: the exercise card shows the exercise&rsquo;s cut-out figure with its target and the sets done so far. Below it, each set is one line with the previous result, the weight, the reps and the Difficulty, the row being filled in is tinted, and a bar above the keyboard reads &lsaquo; &minus; bar + &#10003;." loading="lazy" decoding="async"></picture></div>
-            <figcaption>Logging: one line per set</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure>
-            <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/today-dark.webp"><img src="assets/shots/today-light.webp" width="560" height="1218" alt="The Today screen: the planned Push A workout with a Start Push A button, six exercises with their sets, reps and difficulty, and Cinder at level 6 in the corner." loading="lazy" decoding="async"></picture></div>
-            <figcaption>Today: the planned workout</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure>
-            <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/library-exercises-dark.webp"><img src="assets/shots/library-exercises-light.webp" width="560" height="1218" alt="The Library screen with the exercise list open, showing built-in chest exercises, each with a cut-out figure of the movement on the app&rsquo;s own background, the muscles it works and a one-line note." loading="lazy" decoding="async"></picture></div>
-            <figcaption>Library: the exercises</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure>
-            <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/exercise-history-dark.webp"><img src="assets/shots/exercise-history-light.webp" width="560" height="1218" alt="The Barbell Bench Press history screen: best estimated one-rep max and heaviest set, a one-year chart, and a sidebar of other exercises." loading="lazy" decoding="async"></picture></div>
-            <figcaption>An exercise&rsquo;s records and charts</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure>
-            <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/schedule-dark.webp"><img src="assets/shots/schedule-light.webp" width="560" height="1218" alt="The Schedule screen: Set a goal and Pick a program cards above the December calendar, with ticks on trained days and dots on planned days." loading="lazy" decoding="async"></picture></div>
-            <figcaption>Schedule: two ways to plan, and the month</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure>
-            <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/companion-picker-dark.webp"><img src="assets/shots/companion-picker-light.webp" width="560" height="1218" alt="The companion roster in Settings: Rivet, Cinder marked Active, and Grit, each with its own description, signature stat, level and XP." loading="lazy" decoding="async"></picture></div>
-            <figcaption>Settings: the companion roster</figcaption>
-          </figure>
-        </li>
+      <p class="gl-scroll-hint" id="roster-hint">Scroll to meet all eleven <span aria-hidden="true">→</span></p>
+      <ul class="gl-roster" tabindex="0" aria-label="The eleven companions at level 15" aria-describedby="roster-hint"><li><figure><img src="assets/creatures/forgebot/s15-idle.webp" width="420" height="630" alt="A scrap-can robot in armour." loading="lazy" decoding="async"><figcaption>Rivet</figcaption></figure></li>
+<li><figure><img src="assets/creatures/emberfox/s15-idle.webp" width="420" height="630" alt="An armoured fox with turquoise flame tails." loading="lazy" decoding="async"><figcaption>Cinder</figcaption></figure></li>
+<li><figure><img src="assets/creatures/golem/s15-idle.webp" width="420" height="630" alt="A stone golem with glowing details." loading="lazy" decoding="async"><figcaption>Grit</figcaption></figure></li>
+<li><figure><img src="assets/creatures/warrior_m/s15-idle.webp" width="420" height="630" alt="A warrior in dark armour with a golden sword." loading="lazy" decoding="async"><figcaption>Bram</figcaption></figure></li>
+<li><figure><img src="assets/creatures/warrior_f/s15-idle.webp" width="420" height="630" alt="A warrior in armour." loading="lazy" decoding="async"><figcaption>Rin</figcaption></figure></li>
+<li><figure><img src="assets/creatures/mage_m/s15-idle.webp" width="420" height="630" alt="A mage with a staff." loading="lazy" decoding="async"><figcaption>Oren</figcaption></figure></li>
+<li><figure><img src="assets/creatures/mage_f/s15-idle.webp" width="420" height="630" alt="A mage in robes." loading="lazy" decoding="async"><figcaption>Lumi</figcaption></figure></li>
+<li><figure><img src="assets/creatures/lion/s15-idle.webp" width="420" height="630" alt="A lion in armour." loading="lazy" decoding="async"><figcaption>Kael</figcaption></figure></li>
+<li><figure><img src="assets/creatures/fairy/s15-idle.webp" width="420" height="630" alt="A flower fairy with wings." loading="lazy" decoding="async"><figcaption>Pip</figcaption></figure></li>
+<li><figure><img src="assets/creatures/elf/s15-idle.webp" width="420" height="630" alt="An elf in green armour holding a staff." loading="lazy" decoding="async"><figcaption>Elowen</figcaption></figure></li>
+<li><figure><img src="assets/creatures/wolf/s15-idle.webp" width="420" height="630" alt="A wolf with glowing details." loading="lazy" decoding="async"><figcaption>Ash</figcaption></figure></li></ul>
+      <ul class="gl-companion-facts">
+        <li><h3>A word at records</h3><p>Your companion speaks in a small speech cloud when you log a personal record.</p></li>
+        <li><h3>When you open GroLift</h3><p>One companion plays a 2.5-second clip at launch, or stays still with Reduce Motion on.</p></li>
+        <li><h3>Optional seasonal looks</h3><p>Companions have optional seasonal looks for eleven festivals.</p></li>
+      </ul>
+      <p class="gl-companion-note">After a break, it gets sleepy. It never scolds you.<br><strong>One workout wakes it.</strong></p>
+    </div>
+  </section>
+
+  <section class="gl-section" id="screens" aria-labelledby="screens-title">
+    <div class="wrap">
+      <div class="gl-section-head"><div><p class="gl-eyebrow">Inside GroLift</p><h2 id="screens-title">Log. Plan. Look back.</h2></div><p>App screens with sample data.</p></div>
+      <ol class="gl-screens"><li><h3><span>01</span>Log each set</h3><p>Record weight, reps and optional Difficulty from 5–10; tick a set to start the rest timer.</p><figure class="gl-phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/logging-dark.webp"><img src="assets/shots/logging-light.webp" width="560" height="1218" alt="Workout log with weight, reps and Difficulty on each set row." loading="lazy" decoding="async"></picture></figure></li>
+<li><h3><span>02</span>Plan your week</h3><p>Set a goal or pick a program, and the calendar fills the days you choose.</p><figure class="gl-phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/schedule-dark.webp"><img src="assets/shots/schedule-light.webp" width="560" height="1218" alt="Schedule with goal and program options above the workout calendar." loading="lazy" decoding="async"></picture></figure></li>
+<li><h3><span>03</span>See your progress</h3><p>View your last seven days, four weeks of muscle effort and personal records.</p><figure class="gl-phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/progress-dark.webp"><img src="assets/shots/progress-light.webp" width="560" height="1218" alt="Progress screen with seven days of training bars, Cinder at level 6 and a muscle-effort figure." loading="lazy" decoding="async"></picture></figure></li></ol>
+      <div class="gl-library"><p><strong>414</strong><span>exercises with demo videos</span></p><div><h3>The library, offline too</h3><p>Each exercise has a short looping video and a figure showing the muscles it works.</p></div></div>
+      <ul class="gl-facts">
+        <li><h3>Weights and cardio</h3><p>Log weight and reps for sets, or time and distance for cardio, with warm-up sets kept out of records.</p></li>
+        <li><h3>Routines you can change</h3><p>Use built-in routines and programs, make your own, or share a routine as a small file.</p></li>
+        <li><h3>Plans that can change</h3><p>Swap exercises when kit is missing, mark areas to go easy on, and mark days as done, missed, sick or skipped.</p></li>
+        <li><h3>Records from your training</h3><p>Track heaviest weight, most reps, estimated one-rep max, longest distance and fastest pace.</p></li>
+        <li><h3>Awards you keep</h3><p>A sick day freezes your streak, awards are never taken back, and you can share a progress card as an image.</p></li>
+        <li><h3>On your Lock Screen</h3><p>On iPhone, your workout shows on the Lock Screen and in the Dynamic Island.</p></li>
       </ul>
     </div>
   </section>
 
-  <!-- 3. The companion: four of the fifteen levels, and the eleven companions. -->
-  <section class="section rule" id="companion" aria-labelledby="companion-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="companion-title">Your companion</h2>
-        <p class="lede">Pick one of eleven companions. It earns XP on the days you train and climbs fifteen levels. Your weight never counts.</p>
-      </div>
-      <div class="card companion-card">
-          <div class="companion-block">
-            <h3>Cinder at levels 1, 5, 10 and 15</h3>
-            <ol class="levels">
-              <li><img src="assets/creatures/emberfox/s1-idle.webp" width="420" height="630" alt="Small orange fox with one turquoise flame tail." loading="lazy" decoding="async"><span class="floor"><b>Level 1</b>When you pick it</span></li>
-              <li><img src="assets/creatures/emberfox/s5-idle.webp" width="420" height="630" alt="Orange fox with shoulder armour and several turquoise tails." loading="lazy" decoding="async"><span class="floor"><b>Level 5</b>70 XP</span></li>
-              <li><img src="assets/creatures/emberfox/s10-idle.webp" width="420" height="630" alt="Armoured fox with turquoise chest plates and pointed tails." loading="lazy" decoding="async"><span class="floor"><b>Level 10</b>270 XP</span></li>
-              <li><img src="assets/creatures/emberfox/s15-idle.webp" width="420" height="630" alt="Armoured fox surrounded by large turquoise flame tails." loading="lazy" decoding="async"><span class="floor"><b>Level 15</b>600 XP, the top</span></li>
-            </ol>
-            <p class="levels-caption">A training day earns 10 XP. Hard sets or hard cardio add up to 5 more. Level 2 comes with your first training day, and XP only ever goes up.</p>
-          </div>
-
-          <div class="companion-block">
-            <h3>The eleven companions at level 15</h3>
-            <ul class="roster">
-              <li><img src="assets/creatures/forgebot/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Rivet</li>
-              <li><img src="assets/creatures/emberfox/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Cinder</li>
-              <li><img src="assets/creatures/golem/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Grit</li>
-              <li><img src="assets/creatures/warrior_m/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Bram</li>
-              <li><img src="assets/creatures/warrior_f/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Rin</li>
-              <li><img src="assets/creatures/mage_m/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Oren</li>
-              <li><img src="assets/creatures/mage_f/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Lumi</li>
-              <li><img src="assets/creatures/lion/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Kael</li>
-              <li><img src="assets/creatures/fairy/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Pip</li>
-              <li><img src="assets/creatures/elf/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Elowen</li>
-              <li><img src="assets/creatures/wolf/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async">Ash</li>
-            </ul>
-          </div>
-
-          <details>
-            <summary>In detail</summary>
-            <ul class="detail-list">
-              <li>There are eleven companions, from a scrap-can robot to a flower fairy and a wolf pup. Each has its own voice.</li>
-              <li>A training day gives 10 XP. For the bonus, every eight cardio minutes rated 7 or higher count like one set rated 7 or higher; each pair adds 1 XP, up to 5 extra a day. Warm-ups do not count. Level 15 needs 600 XP, which is at least 40 training days for your first companion.</li>
-              <li>Each of your first four companions to reach level 15 adds a 15% XP boost for later training days, up to 60%.</li>
-              <li>A training day&rsquo;s XP goes to the companion you had chosen when that day was first counted. Each companion has its own level, and a level only ever goes up.</li>
-              <li>Switch any time: the one you leave waits at its level with everything kept.</li>
-              <li>Your weight, the weight you lift and how you look never change it.</li>
-              <li>Each companion also counts one number of its own, such as sets or good weeks.</li>
-              <li>It has a mood. After a break it gets sleepy, but it never scolds you. One workout wakes it up.</li>
-              <li>It speaks in a small speech cloud when something happens, like a new record. Double-tap it to open its guide.</li>
-              <li>When the app starts, or when you come back after at least 30 minutes away, one companion plays a clip of about two and a half seconds. With Reduce Motion on, it stays still.</li>
-            </ul>
-          </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. Where your data is stored. -->
-  <section class="section rule" id="data" aria-labelledby="data-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="data-title">Where your data is stored</h2>
-        <p class="lede">On your phone. Nothing leaves it unless you connect, switch on or send something yourself.</p>
-      </div>
-      <ul class="data-list">
-        <li class="card">
-          <span class="tag">Stays on your phone</span>
-          <h3>Your training log</h3>
-          <p>Every workout, set, weigh-in, goal and setting is saved on your phone. There is no account and no server. We cannot see your data, and we never have a copy.</p>
-        </li>
-        <li class="card">
-          <span class="tag tag-choice">Only if you connect it</span>
-          <h3>Apple Health</h3>
-          <p>On iPhone, Apple Health is off until you connect it. Then the app can read your weight, a few body details and cardio from other apps. It adds your finished workouts and weigh-ins to Health. You choose what it may read, and you can disconnect at any time.</p>
-        </li>
-        <li class="card">
-          <span class="tag tag-choice">Only if you turn it on</span>
-          <h3>Crash reports</h3>
-          <p>Crash reports are off unless you switch them on in Settings. If you do, a crash sends a technical report to Sentry, a crash service hosted in the EU. It holds the error, your device model, the system and app version, device state such as free memory and language, and a random ID that links reports from the same installation. It keeps no trail of the screens you used, and the app does not attach your workout log, your body metrics or your Health records.</p>
-        </li>
-        <li class="card">
-          <span class="tag tag-choice">Only if you send it</span>
-          <h3>Backups, spreadsheets and sharing</h3>
-          <p>The app saves backups inside itself, on your phone, and deleting the app deletes them. You can also share a backup as a file, make a spreadsheet of your log, share a routine you made, or share a progress card. You choose where a shared file goes, for example email or AirDrop. Your phone&rsquo;s own backup service may keep a copy of the app&rsquo;s data too.</p>
-        </li>
-      </ul>
-      <p class="plain-note">
-        There are no adverts, no analytics and no tracking in the app. Reminders are set on the
-        phone itself, so we never know when one goes off. The full detail is in the
-        <a href="gymtracker-privacy.html">GroLift privacy policy</a>.
-      </p>
-    </div>
-  </section>
-
-  <!-- 5. What it does: six groups, one line each, details on request. -->
-  <section class="section rule" id="features" aria-labelledby="features-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="features-title">What it does</h2>
-        <p>Open &ldquo;In detail&rdquo; under any group for the full list.</p>
-      </div>
-
-      <ul class="features">
-        <li class="feature card">
-          <div class="feature-head">
-            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 9l2 2 4-4M8 15.5h8"/></svg></span>
-            <div>
-              <h3>Log a workout</h3>
-              <p>One line per set. Fill it in, tick it, and the next set is ready.</p>
-            </div>
-          </div>
-          <details>
-            <summary>In detail</summary>
-            <ul class="detail-list">
-              <li>Each set records the weight and the reps. You can also give it a Difficulty from 5 to 10, in half steps. It is optional. The app suggests your previous rating or the routine&rsquo;s target when it has one; otherwise it starts at 8.</li>
-              <li>Each set is one line: the set, last time&rsquo;s result, the weight, the reps and the Difficulty. The row you are on is tinted. A bar above the keyboard moves between the boxes, steps the value with &minus; and +, and its &#10003; logs the set and moves on to the next one. Correct a logged set in the same line. The larger classic rows are a switch in Settings.</li>
-              <li>Each exercise card shows the exercise&rsquo;s figure, its target sets, reps and Difficulty, and how many sets you have done.</li>
-              <li>Ticking a set starts a rest timer. It aims for 90 seconds on big lifts and 60 on single-muscle moves. You can change it.</li>
-              <li>Mark a set as a warm-up. It stays in your log but never counts toward records.</li>
-              <li>For runs, rides, rows, swims and walks, log the time and distance. The app shows your pace, and keeps your longest distance and fastest pace. Difficulty uses cardio words here, from light to all-out.</li>
-              <li>Every exercise logs the measure that fits it: holds in seconds, carries in metres, assisted exercises log the Assist, and one-arm or one-leg moves side by side.</li>
-              <li>Nothing planned today? Quick Start begins any routine. Each one shows a figure of the muscles it works.</li>
-              <li>On iPhone, your workout shows on the Lock Screen and in the Dynamic Island, with the exercise&rsquo;s figure, a dial for the rest and your sets as 2/4. On iOS 17 or later you can log the set, skip a rest or add 30 seconds from there.</li>
-              <li>When a rest ends with your phone locked, you get an alert. On iPhone it stays quiet if the ring/silent switch is on silent. If you like, the app can also say it out loud.</li>
-            </ul>
-          </details>
-        </li>
-
-        <li class="feature card">
-          <div class="feature-head">
-            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span>
-            <div>
-              <h3>Reminders and extras</h3>
-              <p>Celebrations, optional reminders and a glossary.</p>
-            </div>
-          </div>
-          <details>
-            <summary>In detail</summary>
-            <ul class="detail-list">
-              <li>A small celebration when you set a personal record, in lifting or cardio, or reach a streak milestone.</li>
-              <li>Seasonal looks for eleven festivals and observances in the year, such as Pride, Diwali and Christmas. Only for the ones you tick.</li>
-              <li>Optional reminders for a weekly weigh-in and the weekly check-in, and a note after two weeks without a workout.</li>
-              <li>The app follows your phone&rsquo;s light or dark setting. You can choose Light or Dark instead in Settings.</li>
-              <li>A built-in glossary explains the terms the app uses.</li>
-              <li>It all works without internet.</li>
-            </ul>
-          </details>
-        </li>
-
-        <li class="feature card wide has-shot">
-          <div class="feature-main">
-            <div class="feature-head">
-              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M8 15h2M14 15h2"/></svg></span>
-              <div>
-                <h3>Plan your weeks</h3>
-                <p>Set a goal or pick a program. Your calendar fills in.</p>
-              </div>
-            </div>
-            <details open>
-              <summary>In detail</summary>
-              <ul class="detail-list">
-                <li>When nothing is planned, Schedule shows two cards side by side: Set a goal, and Pick a program.</li>
-                <li>A goal says what you are working towards, and by when. The wizard asks its questions over five screens, then picks a program to match.</li>
-                <li>You choose the days you can train. Sessions only go on those days.</li>
-                <li>Tell the app what equipment you have, or pick &ldquo;just my body&rdquo;. It only suggests what you can do.</li>
-                <li>Missing a piece of kit today? Swap the exercise for one that works the same muscles.</li>
-                <li>In Settings &rsaquo; Profile, mark areas to go easy on. The app stops suggesting them and tells you when a plan includes them. It never stops you.</li>
-                <li>The calendar marks each day: &#10003; done, &#10005; missed, &#10010; sick day, or skipped.</li>
-                <li>A short check-in every seven days asks how the plan is going. It can only change how much cardio you plan, and nothing changes unless you choose.</li>
-                <li>A weight goal shows a rough daily calorie figure from your height, weight and age. It is an estimate, not advice, and there is no food diary.</li>
-              </ul>
-            </details>
-          </div>
-          <figure class="shot-side shot-crop">
-            <div class="frame"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/schedule-calendar-dark.webp"><img src="assets/shots/schedule-calendar-light.webp" width="560" height="511" alt="The Schedule calendar for December 2025, with ticks on trained days and dots on planned days." loading="lazy" decoding="async"></picture></div>
-            <figcaption>Schedule: trained and planned days</figcaption>
-          </figure>
-        </li>
-
-        <li class="feature card wide has-shot">
-          <div class="feature-main">
-            <div class="feature-head">
-              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 7.5v9M3.5 10v4M18 7.5v9M20.5 10v4M6 12h12"/></svg></span>
-              <div>
-                <h3>Find exercises</h3>
-                <p>414 exercises, each with a short demo video.</p>
-              </div>
-            </div>
-            <details open>
-              <summary>In detail</summary>
-              <ul class="detail-list">
-                <li>Every built-in exercise has a looping demo clip. The clips are inside the app, so they play without internet.</li>
-                <li>In the Library and the exercise picker, each exercise shows a cut-out figure of the movement on the app&rsquo;s own background.</li>
-                <li>A body figure shows which muscles each exercise works.</li>
-                <li>Each exercise is marked Compound, Isolation or Cardio.</li>
-                <li>Search the Library for exercises, routines and programs in one box. Exercises and workouts that mainly work the muscle you typed come first, and a word like &ldquo;legs&rdquo; finds every exercise for that part of the body.</li>
-                <li>Use the built-in routines and programs, or copy one and make it your own.</li>
-                <li>Add your own exercises and routines.</li>
-                <li>Share a routine or program you made with a friend as a small file. It holds the names you typed, the exercises and their order, the sets, reps or cardio minutes, the Difficulty, and for a program the planned weekdays. Your own exercises travel with their names and muscle groups. Your logged workouts are left out.</li>
-              </ul>
-            </details>
-          </div>
-          <figure class="shot-side shot-phone">
-            <div class="frame"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/library-routines-dark.webp"><img src="assets/shots/library-routines-light.webp" width="560" height="1218" alt="The Library&rsquo;s Routines list with 91 built-in routines, each row led by a small figure of the muscles the routine works, on the app&rsquo;s own background." loading="lazy" decoding="async"></picture></div>
-            <figcaption>Library: built-in routines</figcaption>
-          </figure>
-        </li>
-
-        <li class="feature card wide has-shot">
-          <div class="feature-main">
-            <div class="feature-head">
-              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16M7 16.5v-4M12 16.5V7M17 16.5v-6.5"/></svg></span>
-              <div>
-                <h3>See your progress</h3>
-                <p>Charts of the work you have done.</p>
-              </div>
-            </div>
-            <details open>
-              <summary>In detail</summary>
-              <ul class="detail-list">
-                <li>Last 7 days: one bar for each day&rsquo;s work. Drag it to look further back.</li>
-                <li>Muscle effort: a front and back body figure. Each muscle is coloured by how much work it got over the last 4 weeks.</li>
-                <li>Your companion, with its level and an XP ring that shows how far the next level is.</li>
-                <li>Weight chart: your weigh-ins on a timeline, with the normal range for your height.</li>
-                <li>Personal records: your heaviest weight, most reps, and estimated one-rep max. For cardio, your longest distance and fastest pace.</li>
-                <li>Streaks count the weeks you trained without missing a planned workout. A sick day freezes a streak instead of breaking it.</li>
-                <li>Awards: medals and trophies. Once you earn one, it is never taken back.</li>
-                <li>A training profile with six readings on one chart.</li>
-                <li>Share my progress sends the card as an image. If the image cannot be made, it sends a short message.</li>
-              </ul>
-            </details>
-          </div>
-          <figure class="shot-side shot-phone">
-            <div class="frame"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/progress-dark.webp"><img src="assets/shots/progress-light.webp" width="560" height="1218" alt="The Progress screen: Cinder at level 6 with its XP ring, a bar chart of the last 7 days, and the muscle effort figures below." loading="lazy" decoding="async"></picture></div>
-            <figcaption>Progress: the companion, XP and the last 7 days</figcaption>
-          </figure>
-        </li>
-
-        <li class="feature card wide has-shot">
-          <div class="feature-main">
-            <div class="feature-head">
-              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 7v6.5M9 10.5l3 3 3-3M10 18.5h4"/></svg></span>
-              <div>
-                <h3>Backups and export</h3>
-                <p>Back up, restore, and take your log with you.</p>
-              </div>
-            </div>
-            <details open>
-              <summary>In detail</summary>
-              <ul class="detail-list">
-                <li>The app backs itself up a few seconds after you log or change a set. It keeps the newest three backups and the latest one from each of the last seven days it backed up, inside the app, where the Files app does not show them. Deleting the app deletes them too.</li>
-                <li>Share a backup sends your whole log as one file to Files, iCloud Drive, Mail or AirDrop. Open that file with GroLift, or pick it under Settings &rsaquo; Data &rsaquo; Restore, to bring everything back, even after deleting the app.</li>
-                <li>Tap Back up now in Settings whenever you like.</li>
-                <li>Restore replaces GroLift&rsquo;s current data with a backup or a backup file. It saves a rescue copy of what was there first.</li>
-                <li>Export a spreadsheet of everything you have logged. Email it, or save it to Files.</li>
-                <li>Import a spreadsheet the app made, on this phone or a new one. It adds new workouts, sets, weigh-ins and your own exercises and routines. The spreadsheet also holds goals, programs, the calendar, your profile and settings, but importing it does not restore them.</li>
-                <li>On iPhone, connect Apple Health if you want to, and disconnect it at any time.</li>
-              </ul>
-            </details>
-          </div>
-          <figure class="shot-side shot-phone">
-            <div class="frame"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/settings-data-dark.webp"><img src="assets/shots/settings-data-light.webp" width="560" height="1218" alt="Settings, Data: Back up now, Share a backup, Export and Import a spreadsheet, Restore and Reset all data." loading="lazy" decoding="async"></picture></div>
-            <figcaption>Settings: Data</figcaption>
-          </figure>
-        </li>
-
+  <section class="gl-section gl-data" id="data" aria-labelledby="data-title">
+    <div class="wrap gl-data-grid">
+      <div><p class="gl-eyebrow">Your log, on your phone</p><h2 id="data-title">No account.<br>No server.<br><em>Your data.</em></h2><p>Everything you enter stays on your phone.</p><a class="gl-text-link" href="gymtracker-privacy.html">Read the privacy policy <span aria-hidden="true">↗</span></a></div>
+      <ul class="gl-data-list">
+        <li><h3>Offline, videos included</h3><p>Everything works offline, with no ads, tracking or analytics.</p></li>
+        <li><h3>Back up and restore</h3><p>Share a backup file to Files, iCloud Drive, Mail or AirDrop, or export and import a spreadsheet.</p></li>
+        <li><h3>Apple Health is optional</h3><p>Only if connected, it reads weight, body details and cardio, and writes workouts and weigh-ins.</p></li>
+        <li><h3>Crash reports start off</h3><p>If you turn them on, Sentry receives technical details only, hosted in the EU.</p></li>
       </ul>
     </div>
   </section>
 
-  <!-- 6. Who it is for, and who it is not for. -->
-  <section class="section rule" id="fit" aria-labelledby="fit-title">
+  <section class="gl-section" id="questions" aria-labelledby="questions-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="fit-title">Who GroLift is for</h2>
+      <div class="gl-section-head"><div><p class="gl-eyebrow">Before you install</p><h2 id="questions-title">A few things to know.</h2></div><p>Needs iOS/iPadOS 16.4+ or Android 7.0+.</p></div>
+      <div class="gl-questions">
+        <div><h3>Will it stay free?</h3><p>Install now and it stays free for you for good, with no subscription or trial; a later version brings the subscription back for new installs only.</p></div>
+        <div><h3>What about app backups?</h3><p>Automatic backups stay inside the app and are deleted with it; share a backup file to keep a separate copy.</p></div>
+        <div><h3>Is it for me?</h3><p>It suits weights, cardio or both, at the gym, at home or with bodyweight, whether you are a beginner or experienced.</p></div>
+        <div><h3>What does it leave out?</h3><p>There is no social feed, coaching, medical advice, food diary or cloud sync across devices.</p></div>
+        <div><h3>Where can I get help?</h3><p>The app has a glossary, and support is available at <a href="mailto:support@kalikoutsi.com">support@kalikoutsi.com</a>.</p></div>
       </div>
-      <div class="fit">
-        <div class="card">
-          <h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A good fit if you</h3>
-          <ul>
-            <li>want a workout log that stays private</li>
-            <li>lift weights, do cardio, or both</li>
-            <li>train at a gym, at home, or with just your body</li>
-            <li>are just starting out, or have trained for years</li>
-            <li>want to see your training over time</li>
-          </ul>
-        </div>
-        <div class="card not">
-          <h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>Not the right app if you want</h3>
-          <ul>
-            <li>a social feed, or to follow friends online</li>
-            <li>a personal coach or medical advice</li>
-            <li>to log your food or count calories</li>
-            <li>your data in the cloud, shared across devices</li>
-          </ul>
-        </div>
-      </div>
+      <nav class="gl-help" aria-label="GroLift help and policies"><a href="gymtracker-support.html">Support <span aria-hidden="true">↗</span></a><a href="gymtracker-privacy.html">Privacy policy <span aria-hidden="true">↗</span></a><a href="gymtracker-terms.html">Terms of use <span aria-hidden="true">↗</span></a></nav>
     </div>
   </section>
 
-  <!-- 7. Questions. -->
-  <section class="section rule" id="faq" aria-labelledby="faq-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="faq-title">Questions</h2>
-      </div>
-      <div class="faq">
-        <details>
-          <summary>Do I need an account?</summary>
-          <p>No. You open the app and start. There is nothing to sign up for, and we never ask for your email.</p>
-        </details>
-        <details>
-          <summary>Where is my data kept?</summary>
-          <p>On your phone. We never receive your workout database. If you turn on crash reports, we receive technical reports through Sentry. Your phone&rsquo;s own backup may keep a copy of the app&rsquo;s data. Files leave your phone only when you share a backup, export a spreadsheet, or share a routine or a progress card.</p>
-        </details>
-        <details>
-          <summary>Does it work without internet?</summary>
-          <p>Yes. Everything works offline, including the exercise videos.</p>
-        </details>
-        <details>
-          <summary>Does it use Apple Health?</summary>
-          <p>Only if you connect it. It can then read your weight, a few body details and cardio from other apps. It can also add your workouts and weigh-ins to Health. You choose what it may read, and you can disconnect at any time.</p>
-        </details>
-        <details>
-          <summary>What if I lose my phone, or get a new one?</summary>
-          <p>We cannot get your data back for you, because we never have it. Your phone&rsquo;s own backup includes the app&rsquo;s data. The backups inside the app are deleted with the app. To keep a copy somewhere else, share a backup to Files, iCloud Drive or Mail. On a new phone, open that file with GroLift to bring everything back. You can also export a spreadsheet and import it to bring back your workouts and weigh-ins, but importing does not restore your goals, programs or settings.</p>
-        </details>
-        <details>
-          <summary>Is it medical advice?</summary>
-          <p>No. GroLift is for general fitness. It does not check injuries. If you are injured, ill or pregnant, talk to a doctor before you start or change your training.</p>
-        </details>
-        <details>
-          <summary>How much does it cost?</summary>
-          <p>Nothing. Launch offer: GroLift is free. Install it now and it stays free for you for good, with no subscription and no trial. A later version will bring back the subscription for new installs only. There is nothing to buy in the app: no subscribe sheet, no trial that runs out. If you subscribed under the old name, before version 1.5.0, that subscription is no longer needed; cancel it in the Settings app (tap your name, then Subscriptions) and Apple handles any refund at reportaproblem.apple.com.</p>
-        </details>
-        <details>
-          <summary>How do I get help?</summary>
-          <p>Email <a href="mailto:gymtracker_support@kalikoutsi.com">gymtracker_support@kalikoutsi.com</a>, the same address you find under Settings &rsaquo; About. Inside the app, the glossary explains every term in plain words.</p>
-        </details>
-      </div>
-
-      <div class="legal-links">
-        <a class="btn btn-quiet" href="gymtracker-support.html">Support</a>
-        <a class="btn btn-quiet" href="gymtracker-privacy.html">Privacy policy</a>
-        <a class="btn btn-quiet" href="gymtracker-terms.html">Terms of use</a>
-      </div>
-    </div>
+  <section class="gl-compare" id="compare" aria-labelledby="compare-title">
+    <div class="wrap"><h2 id="compare-title">Choosing a tracker?</h2><ul><li><a href="grolift-vs-hevy-vs-strong.html">GroLift vs Hevy vs Strong</a></li><li><a href="free-gym-tracker-uk.html">Free gym tracker apps in the UK</a></li><li><a href="switching-to-grolift.html">Switching from Strong or Hevy</a></li></ul></div>
   </section>
-
-  <!-- Comparison pages: for people choosing between trackers. -->
-  <section class="section rule" id="compare" aria-labelledby="compare-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="compare-title">Choosing a tracker?</h2>
-        <p>Three plain pages, checked against the other apps&rsquo; own listings.</p>
-      </div>
-      <ul class="detail-list">
-        <li><a href="grolift-vs-hevy-vs-strong.html">GroLift vs Hevy vs Strong</a>: what is free, what needs an account, what each does and does not do.</li>
-        <li><a href="free-gym-tracker-uk.html">Free gym tracker apps in the UK</a>: what &ldquo;free&rdquo; really means in each app.</li>
-        <li><a href="switching-to-grolift.html">Switching from Strong or Hevy</a>: how to export your history and start without losing your numbers.</li>
-      </ul>
-    </div>
-  </section>
-
 </main>
-
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
