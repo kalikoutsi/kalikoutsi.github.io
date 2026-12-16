@@ -111,9 +111,8 @@ body.app .gl-help a { padding: 12px 20px; border: 1px solid var(--line); border-
 body.app .gl-help a span { margin-left: 16px; }
 body.app .gl-help a:hover { background: var(--accent-soft); text-decoration: underline; }
 body.app .gl-compare { padding-block: 40px; border-top: 1px solid var(--line); }
-body.app .gl-compare .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 32px; }
+body.app .gl-compare .wrap { max-width: 64rem; }
 body.app .gl-compare h2 { font-size: 1.5rem; letter-spacing: -.03em; flex-shrink: 0; }
-body.app .gl-compare ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
 body.app .gl-compare a { display: inline-block; font-size: .875rem; padding-block: 8px; }
 @media (min-width: 48rem) and (max-width: 68rem) {
   body.app .gl-hero-grid { min-height: 650px; }
@@ -158,8 +157,7 @@ body.app .gl-compare a { display: inline-block; font-size: .875rem; padding-bloc
   body.app .gl-data-grid { grid-template-columns: 1fr; gap: 40px; }
   body.app .gl-questions { grid-template-columns: 1fr; gap: 24px; }
   body.app .gl-compare .wrap { display: block; }
-  body.app .gl-compare ul { display: block; }
-}
+  }
 @media (max-width: 25rem) {
   body.app .store-buttons { gap: 10px; }
   body.app .store-btn { padding-inline: 10px; gap: 7px; min-height: 54px; }
@@ -171,15 +169,73 @@ body.app .gl-compare a { display: inline-block; font-size: .875rem; padding-bloc
   body.app .gl-xp > div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
   body.app .gl-xp dd { text-align: right; }
 }
+
+/* All content is visible at rest, including when JavaScript is unavailable. */
+body.app .gl-word { display: inline-block; }
+body.app .gl-orbit::after { display: none; }
+body.app .gl-orbit-inner { position: absolute; inset: 12%; border: 1px solid var(--line); border-radius: 50%; }
+body.app .gl-orbit-dot { position: absolute; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); top: 50%; left: -4px; }
+body.app .gl-orbit > .gl-orbit-dot:nth-child(2) { left: auto; right: 14%; top: 14%; width: 5px; height: 5px; }
+body.app .gl-evolution { position: relative; }
+body.app .gl-evolution::after { content: ''; position: absolute; height: 3px; background: var(--accent); bottom: 0; left: 0; width: 100%; border-radius: 2px; transform-origin: left; }
+body.app .gl-evolution li:nth-child(1) { --i: 0; }
+body.app .gl-evolution li:nth-child(2) { --i: 1; }
+body.app .gl-evolution li:nth-child(3) { --i: 2; }
+body.app .gl-evolution li:nth-child(4) { --i: 3; }
+body.app .gl-roster { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 24px 12px; overflow: visible; padding: 0; }
+body.app .gl-roster li { width: auto; margin: 0; }
+body.app .gl-roster li:nth-child(even) { margin-top: 0; }
+body.app .gl-roster-copy, body.app .gl-marquee-control { display: none; }
+body.app .gl-marquee:focus-visible { outline-color: #93d5db; }
+body.app .gl-fact-tick { display: inline-block; vertical-align: -.2em; width: 24px; height: 24px; margin-right: 8px; fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+body.app .gl-companions .gl-fact-tick { stroke: #93d5db; }
+body.app .gl-library .gl-count { font: inherit; font-variant-numeric: tabular-nums; }
+body.app .gl-compare h2 { margin-bottom: 20px; }
+body.app .gl-compare .comparison-table { margin-bottom: 16px; }
+@media (max-width: 47.99rem) {
+  body.app .gl-evolution { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; overflow: visible; }
+  body.app .gl-evolution span { display: block; font-size: .75rem; }
+  body.app .gl-evolution b { display: block; font-size: 1.5rem; }
+}
 @media (prefers-reduced-motion: no-preference) {
-  body.app .gl-enter { animation: gl-enter 700ms var(--ease) both; }
-  body.app .gl-hero-art { animation-delay: 100ms; }
-  body.app .store-btn, body.app .gl-roster img { transition: transform 220ms var(--ease); }
+  body.app .gl-word { animation: gl-rise 700ms var(--ease) backwards; animation-delay: calc(var(--i) * 110ms); }
+  body.app .gl-cinder-grown { animation: gl-float 6s ease-in-out infinite, gl-flame 4s ease-in-out infinite; }
+  body.app .gl-cinder-small { animation: gl-hop 8s ease-in-out infinite; }
+  body.app .gl-orbit { animation: gl-orbit 60s linear infinite; }
+  body.app .gl-orbit-inner { animation: gl-orbit-inner 60s linear infinite reverse; }
+  body.app .gl-evolution.gl-revealed li { animation: gl-rise 800ms var(--ease) backwards; animation-delay: calc(var(--i) * 180ms); }
+  body.app .gl-evolution.gl-revealed::after { animation: gl-progress 1.6s var(--ease) backwards; }
+  body.app .gl-screens li.gl-revealed { animation: gl-rise 900ms var(--ease) backwards; animation-delay: calc(var(--i) * 150ms); }
+  body.app .gl-phone { transition: transform 500ms var(--ease); }
+  body.app .gl-revealed .gl-fact-tick path { animation: gl-tick 800ms ease backwards; stroke-dasharray: 1; }
+  body.app .gl-marquee-control { display: flex; align-items: center; gap: 10px; width: fit-content; padding: 10px 0; margin-bottom: 16px; font-size: .875rem; color: #c0d5d8; cursor: pointer; }
+  body.app .gl-marquee-control input { width: 18px; height: 18px; accent-color: #93d5db; }
+  body.app .gl-marquee { overflow-x: auto; scrollbar-width: thin; scrollbar-color: #456068 #102b32; }
+  body.app .gl-marquee-track { display: flex; width: max-content; animation: gl-marquee 60s linear infinite; }
+  body.app .gl-marquee .gl-roster { display: grid; grid-template-columns: repeat(11, clamp(150px, 18vw, 210px)); flex: none; gap: 0; padding: 0 0 20px; }
+  body.app .gl-marquee .gl-roster li { padding-inline: 8px; }
+  body.app .gl-marquee:hover .gl-marquee-track,
+  body.app .gl-marquee:focus-within .gl-marquee-track,
+  body.app .gl-companions .wrap:has(#pause-companions:checked) .gl-marquee-track { animation-play-state: paused; }
+  body.app .store-btn { position: relative; overflow: hidden; isolation: isolate; transition: transform 350ms var(--ease); }
+  body.app .store-btn::after { content: ''; position: absolute; pointer-events: none; inset: -40% -50%; background: linear-gradient(110deg, transparent 40%, #ffffff30 50%, transparent 60%); transform: translateX(-100%); }
+  body.app .store-btn:is(:hover, :focus-visible)::after { animation: gl-sheen 650ms ease-out; }
   @media (hover: hover) {
-    body.app .store-btn:hover { transform: translateY(-3px); }
-    body.app .gl-roster li:hover img { transform: translateY(-6px); }
+    body.app .gl-phone:hover { transform: perspective(1000px) rotateY(-5deg) rotateX(2deg); }
+    body.app .store-btn:hover { transform: translateY(-2px); }
   }
-  @keyframes gl-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  @media (max-width: 47.99rem) { body.app .gl-orbit { --orbit-x: -50%; } }
+  @keyframes gl-rise { from { opacity: .35; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes gl-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @keyframes gl-flame { 0%, 100% { filter: drop-shadow(0 8px 12px #22b8b52a); } 50% { filter: drop-shadow(0 8px 20px #22b8b56b); } }
+  @keyframes gl-hop { 0%, 84%, 100% { transform: translateY(0); } 92% { transform: translateY(-10px); } }
+  @keyframes gl-orbit { from { transform: translateX(var(--orbit-x, 0%)) rotate(0); } to { transform: translateX(var(--orbit-x, 0%)) rotate(360deg); } }
+  @keyframes gl-orbit-inner { to { transform: rotate(720deg); } }
+  @keyframes gl-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes gl-marquee { to { transform: translateX(-50%); } }
+  /* Stroke drawing is confined to these small, one-shot SVG ticks. */
+  @keyframes gl-tick { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes gl-sheen { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
 }
 @media (prefers-reduced-motion: reduce) {
   body.app *, body.app *::before, body.app *::after { animation: none !important; transition: none !important; }

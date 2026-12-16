@@ -9,6 +9,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" type="image/png" href="gymtracker-icon.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="compare.css">
 <link rel="stylesheet" href="grolift.css">
 </head>
 <body class="app">
@@ -22,9 +23,9 @@
 <main id="main">
   <section class="gl-hero" id="download" aria-labelledby="app-title">
     <div class="wrap gl-hero-grid">
-      <div class="gl-hero-copy gl-enter">
+      <div class="gl-hero-copy">
         <p class="gl-brand"><img src="gymtracker-icon.png" width="256" height="256" alt=""><span>GroLift<small>Formerly GymTracker</small></span></p>
-        <h1 id="app-title">Log your training.<br><em>Grow a companion.</em></h1>
+        <h1 id="app-title"><span class="gl-word" style="--i:0">Log</span> <span class="gl-word" style="--i:1">your</span> <span class="gl-word" style="--i:2">training.</span><br><em><span class="gl-word" style="--i:3">Grow</span> <span class="gl-word" style="--i:4">a</span> <span class="gl-word" style="--i:5">companion.</span></em></h1>
         <p class="gl-lede">A private workout log for iPhone, iPad and Android.</p>
         <div class="store-buttons" aria-label="Where to get GroLift">
             <a class="store-btn" href="https://apps.apple.com/gb/app/apple-store/id6825001977?pt=129619472&ct=site-app&mt=8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.7c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.5 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5.6-.8 1.1-1.8 1.4-2.8-3-1.1-3-5.4 0-6zM13.9 5.3c.7-.8 1.1-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
@@ -32,8 +33,8 @@
           </div>
         <p class="gl-offer"><strong>Free now. Free for you for good.</strong>Launch offer: install now, with no subscription or trial.</p>
       </div>
-      <figure class="gl-hero-art gl-enter">
-        <span class="gl-orbit" aria-hidden="true"></span>
+      <figure class="gl-hero-art">
+        <span class="gl-orbit" aria-hidden="true"><span class="gl-orbit-dot"></span><span class="gl-orbit-dot"></span><span class="gl-orbit-inner"><span class="gl-orbit-dot"></span></span></span>
         <img class="gl-cinder-grown" src="assets/creatures/emberfox/s15-idle.webp" width="420" height="630" alt="Cinder at level 15: an armoured fox with large turquoise flame tails." fetchpriority="high" decoding="async">
         <img class="gl-cinder-small" src="assets/creatures/emberfox/s1-idle.webp" width="420" height="630" alt="Cinder at level 1: a small fox with a single flame tail." decoding="async">
         <figcaption><span>Cinder</span> Level 1 <span aria-hidden="true">↗</span> Level 15</figcaption>
@@ -62,8 +63,9 @@
         <div><p class="gl-eyebrow">All eleven · Level 15</p><h2 id="roster-title">Pick your companion.</h2></div>
         <p>Switch any time.<br>The one you leave keeps its level.</p>
       </div>
-      <p class="gl-scroll-hint" id="roster-hint">Scroll to meet all eleven <span aria-hidden="true">→</span></p>
-      <ul class="gl-roster" tabindex="0" aria-label="The eleven companions at level 15" aria-describedby="roster-hint"><li><figure><img src="assets/creatures/forgebot/s15-idle.webp" width="420" height="630" alt="A scrap-can robot in armour." loading="lazy" decoding="async"><figcaption>Rivet</figcaption></figure></li>
+      <label class="gl-marquee-control"><input type="checkbox" id="pause-companions"> Pause companions</label>
+      <div class="gl-marquee" tabindex="0" role="region" aria-label="Companions; focus to pause, scroll to explore"><div class="gl-marquee-track">
+<ul class="gl-roster" aria-label="The eleven companions at level 15"><li><figure><img src="assets/creatures/forgebot/s15-idle.webp" width="420" height="630" alt="A scrap-can robot in armour." loading="lazy" decoding="async"><figcaption>Rivet</figcaption></figure></li>
 <li><figure><img src="assets/creatures/emberfox/s15-idle.webp" width="420" height="630" alt="An armoured fox with turquoise flame tails." loading="lazy" decoding="async"><figcaption>Cinder</figcaption></figure></li>
 <li><figure><img src="assets/creatures/golem/s15-idle.webp" width="420" height="630" alt="A stone golem with glowing details." loading="lazy" decoding="async"><figcaption>Grit</figcaption></figure></li>
 <li><figure><img src="assets/creatures/warrior_m/s15-idle.webp" width="420" height="630" alt="A warrior in dark armour with a golden sword." loading="lazy" decoding="async"><figcaption>Bram</figcaption></figure></li>
@@ -74,10 +76,22 @@
 <li><figure><img src="assets/creatures/fairy/s15-idle.webp" width="420" height="630" alt="A flower fairy with wings." loading="lazy" decoding="async"><figcaption>Pip</figcaption></figure></li>
 <li><figure><img src="assets/creatures/elf/s15-idle.webp" width="420" height="630" alt="An elf in green armour holding a staff." loading="lazy" decoding="async"><figcaption>Elowen</figcaption></figure></li>
 <li><figure><img src="assets/creatures/wolf/s15-idle.webp" width="420" height="630" alt="A wolf with glowing details." loading="lazy" decoding="async"><figcaption>Ash</figcaption></figure></li></ul>
+<ul class="gl-roster gl-roster-copy" aria-hidden="true" inert><li><figure><img src="assets/creatures/forgebot/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Rivet</figcaption></figure></li>
+<li><figure><img src="assets/creatures/emberfox/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Cinder</figcaption></figure></li>
+<li><figure><img src="assets/creatures/golem/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Grit</figcaption></figure></li>
+<li><figure><img src="assets/creatures/warrior_m/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Bram</figcaption></figure></li>
+<li><figure><img src="assets/creatures/warrior_f/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Rin</figcaption></figure></li>
+<li><figure><img src="assets/creatures/mage_m/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Oren</figcaption></figure></li>
+<li><figure><img src="assets/creatures/mage_f/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Lumi</figcaption></figure></li>
+<li><figure><img src="assets/creatures/lion/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Kael</figcaption></figure></li>
+<li><figure><img src="assets/creatures/fairy/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Pip</figcaption></figure></li>
+<li><figure><img src="assets/creatures/elf/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Elowen</figcaption></figure></li>
+<li><figure><img src="assets/creatures/wolf/s15-idle.webp" width="420" height="630" alt="" loading="lazy" decoding="async"><figcaption>Ash</figcaption></figure></li></ul>
+</div></div>
       <ul class="gl-companion-facts">
-        <li><h3>A word at records</h3><p>Your companion speaks in a small speech cloud when you log a personal record.</p></li>
-        <li><h3>When you open GroLift</h3><p>One companion plays a 2.5-second clip at launch, or stays still with Reduce Motion on.</p></li>
-        <li><h3>Optional seasonal looks</h3><p>Companions have optional seasonal looks for eleven festivals.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>A word at records</h3><p>Your companion speaks in a small speech cloud when you log a personal record.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>When you open GroLift</h3><p>One companion plays a 2.5-second clip at launch, or stays still with Reduce Motion on.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Optional seasonal looks</h3><p>Companions have optional seasonal looks for eleven festivals.</p></li>
       </ul>
       <p class="gl-companion-note">After a break, it gets sleepy. It never scolds you.<br><strong>One workout wakes it.</strong></p>
     </div>
@@ -89,14 +103,14 @@
       <ol class="gl-screens"><li><h3><span>01</span>Log each set</h3><p>Record weight, reps and optional Difficulty from 5–10; tick a set to start the rest timer.</p><figure class="gl-phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/logging-dark.webp"><img src="assets/shots/logging-light.webp" width="560" height="1218" alt="Workout log with weight, reps and Difficulty on each set row." loading="lazy" decoding="async"></picture></figure></li>
 <li><h3><span>02</span>Plan your week</h3><p>Set a goal or pick a program, and the calendar fills the days you choose.</p><figure class="gl-phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/schedule-dark.webp"><img src="assets/shots/schedule-light.webp" width="560" height="1218" alt="Schedule with goal and program options above the workout calendar." loading="lazy" decoding="async"></picture></figure></li>
 <li><h3><span>03</span>See your progress</h3><p>View your last seven days, four weeks of muscle effort and personal records.</p><figure class="gl-phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/progress-dark.webp"><img src="assets/shots/progress-light.webp" width="560" height="1218" alt="Progress screen with seven days of training bars, Cinder at level 6 and a muscle-effort figure." loading="lazy" decoding="async"></picture></figure></li></ol>
-      <div class="gl-library"><p><strong>414</strong><span>exercises with demo videos</span></p><div><h3>The library, offline too</h3><p>Each exercise has a short looping video and a figure showing the muscles it works.</p></div></div>
+      <div class="gl-library"><p><strong><span class="sr-only">414</span><span class="gl-count" aria-hidden="true">414</span></strong><span>exercises with demo videos</span></p><div><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>The library, offline too</h3><p>Each exercise has a short looping video and a figure showing the muscles it works.</p></div></div>
       <ul class="gl-facts">
-        <li><h3>Weights and cardio</h3><p>Log weight and reps for sets, or time and distance for cardio, with warm-up sets kept out of records.</p></li>
-        <li><h3>Routines you can change</h3><p>Use built-in routines and programs, make your own, or share a routine as a small file.</p></li>
-        <li><h3>Plans that can change</h3><p>Swap exercises when kit is missing, mark areas to go easy on, and mark days as done, missed, sick or skipped.</p></li>
-        <li><h3>Records from your training</h3><p>Track heaviest weight, most reps, estimated one-rep max, longest distance and fastest pace.</p></li>
-        <li><h3>Awards you keep</h3><p>A sick day freezes your streak, awards are never taken back, and you can share a progress card as an image.</p></li>
-        <li><h3>On your Lock Screen</h3><p>On iPhone, your workout shows on the Lock Screen and in the Dynamic Island.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Weights and cardio</h3><p>Log weight and reps for sets, or time and distance for cardio, with warm-up sets kept out of records.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Routines you can change</h3><p>Use built-in routines and programs, make your own, or share a routine as a small file.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Plans that can change</h3><p>Swap exercises when kit is missing, mark areas to go easy on, and mark days as done, missed, sick or skipped.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Records from your training</h3><p>Track heaviest weight, most reps, estimated one-rep max, longest distance and fastest pace.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Awards you keep</h3><p>A sick day freezes your streak, awards are never taken back, and you can share a progress card as an image.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>On your Lock Screen</h3><p>On iPhone, your workout shows on the Lock Screen and in the Dynamic Island.</p></li>
       </ul>
     </div>
   </section>
@@ -105,10 +119,10 @@
     <div class="wrap gl-data-grid">
       <div><p class="gl-eyebrow">Your log, on your phone</p><h2 id="data-title">No account.<br>No server.<br><em>Your data.</em></h2><p>Everything you enter stays on your phone.</p><a class="gl-text-link" href="gymtracker-privacy.html">Read the privacy policy <span aria-hidden="true">↗</span></a></div>
       <ul class="gl-data-list">
-        <li><h3>Offline, videos included</h3><p>Everything works offline, with no ads, tracking or analytics.</p></li>
-        <li><h3>Back up and restore</h3><p>Share a backup file to Files, iCloud Drive, Mail or AirDrop, or export and import a spreadsheet.</p></li>
-        <li><h3>Apple Health is optional</h3><p>Only if connected, it reads weight, body details and cardio, and writes workouts and weigh-ins.</p></li>
-        <li><h3>Crash reports start off</h3><p>If you turn them on, Sentry receives technical details only, hosted in the EU.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Offline, videos included</h3><p>Everything works offline, with no ads, tracking or analytics.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Back up and restore</h3><p>Share a backup file to Files, iCloud Drive, Mail or AirDrop, or export and import a spreadsheet.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Apple Health is optional</h3><p>Only if connected, it reads weight, body details and cardio, and writes workouts and weigh-ins.</p></li>
+        <li><h3><svg class="gl-fact-tick" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m5 12 4.5 4.5L19 7"/></svg>Crash reports start off</h3><p>If you turn them on, Sentry receives technical details only, hosted in the EU.</p></li>
       </ul>
     </div>
   </section>
@@ -128,7 +142,18 @@
   </section>
 
   <section class="gl-compare" id="compare" aria-labelledby="compare-title">
-    <div class="wrap"><h2 id="compare-title">Choosing a tracker?</h2><ul><li><a href="grolift-vs-hevy-vs-strong.html">GroLift vs Hevy vs Strong</a></li><li><a href="free-gym-tracker-uk.html">Free gym tracker apps in the UK</a></li><li><a href="switching-to-grolift.html">Switching from Strong or Hevy</a></li></ul></div>
+    <div class="wrap"><h2 id="compare-title">GroLift at a glance</h2>
+<table class="comparison-table comparison-mini">
+<caption class="sr-only">GroLift, Hevy and Strong features</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">GroLift</th><th scope="col">Hevy</th><th scope="col">Strong</th></tr></thead>
+<tbody>
+<tr><th scope="row">No account needed</th><td><svg class="compare-mark yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="m5 12 4.5 4.5L19 7"/></svg></td><td><svg class="compare-mark no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="m6 6 12 12M18 6 6 18"/></svg></td><td><svg class="compare-mark no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="m6 6 12 12M18 6 6 18"/></svg><span class="compare-note">needed for sync</span></td></tr>
+<tr><th scope="row">Everything free, no caps</th><td><svg class="compare-mark yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="m5 12 4.5 4.5L19 7"/></svg></td><td><svg class="compare-mark no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="m6 6 12 12M18 6 6 18"/></svg><span class="compare-note">free tier: 4 routines, 3 months of history, 7 custom exercises</span></td><td><svg class="compare-mark no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="m6 6 12 12M18 6 6 18"/></svg><span class="compare-note">free tier: 3 custom routines</span></td></tr>
+<tr><th scope="row">Your data stays on your phone</th><td><svg class="compare-mark yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="m5 12 4.5 4.5L19 7"/></svg></td><td><svg class="compare-mark no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="m6 6 12 12M18 6 6 18"/></svg><span class="compare-note">on Hevy’s servers</span></td><td><svg class="compare-mark no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="m6 6 12 12M18 6 6 18"/></svg><span class="compare-note">on Strong Cloud</span></td></tr>
+<tr><th scope="row">A companion that levels up</th><td><svg class="compare-mark yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="m5 12 4.5 4.5L19 7"/></svg></td><td><svg class="compare-mark no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="m6 6 12 12M18 6 6 18"/></svg></td><td><svg class="compare-mark no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="m6 6 12 12M18 6 6 18"/></svg></td></tr>
+</tbody>
+</table>
+    <a href="grolift-vs-hevy-vs-strong.html">See the full comparison</a></div>
   </section>
 </main>
 <footer class="site-footer">
@@ -148,5 +173,42 @@
   </div>
 </footer>
 
+<script>
+(() => {
+  const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+  const targets = [...document.querySelectorAll('.gl-evolution, .gl-screens li, .gl-library, .gl-facts li, .gl-data-list li, .gl-companion-facts li')];
+  const count = document.querySelector('.gl-count');
+  let observer, frame;
+  document.querySelectorAll('.gl-screens li').forEach((el, i) => el.style.setProperty('--i', i));
+  function countUp() {
+    const start = performance.now();
+    function step(now) {
+      const progress = Math.min((now - start) / 1600, 1);
+      count.textContent = Math.round(414 * (1 - Math.pow(1 - progress, 3)));
+      if (progress < 1 && motion.matches) frame = requestAnimationFrame(step);
+      else count.textContent = '414';
+    }
+    frame = requestAnimationFrame(step);
+  }
+  function setup() {
+    observer?.disconnect();
+    cancelAnimationFrame(frame);
+    count.textContent = '414';
+    targets.forEach(el => el.classList.remove('gl-revealed'));
+    if (!motion.matches || !('IntersectionObserver' in window)) return;
+    observer = new IntersectionObserver(entries => {
+      entries.forEach(({target, isIntersecting}) => {
+        if (!isIntersecting) return;
+        target.classList.add('gl-revealed');
+        if (target.classList.contains('gl-library')) countUp();
+        observer.unobserve(target);
+      });
+    }, {threshold: 0.15});
+    targets.forEach(el => observer.observe(el));
+  }
+  motion.addEventListener('change', setup);
+  setup();
+})();
+</script>
 </body>
 </html>
