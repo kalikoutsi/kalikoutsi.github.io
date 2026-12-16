@@ -96,7 +96,7 @@ body.app .gl-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 
 body.app .gl-facts li { border-top: 1px solid var(--line); padding-top: 24px; }
 body.app .gl-facts p, body.app .gl-data-list p, body.app .gl-questions p { font-size: .9375rem; color: var(--ink-2); }
 body.app .gl-data { background: var(--gl-panel); }
-body.app .gl-data-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+body.app .gl-data-grid { display: grid; grid-template-columns: 1fr; gap: 0; }
 body.app .gl-data h2 { margin-bottom: 28px; }
 body.app .gl-data-grid > div > p:not(.gl-eyebrow) { color: var(--ink-2); }
 body.app .gl-text-link { display: inline-block; font-weight: 600; font-size: .9375rem; padding-block: 12px; }
@@ -186,7 +186,6 @@ body.app .gl-roster { display: grid; grid-template-columns: repeat(auto-fit, min
 body.app .gl-roster li { width: auto; margin: 0; }
 body.app .gl-roster li:nth-child(even) { margin-top: 0; }
 body.app .gl-roster-copy, body.app .gl-marquee-control { display: none; }
-body.app .gl-marquee:focus-visible { outline-color: #93d5db; }
 body.app .gl-fact-tick { display: inline-block; vertical-align: -.2em; width: 24px; height: 24px; margin-right: 8px; fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
 body.app .gl-companions .gl-fact-tick { stroke: #93d5db; }
 body.app .gl-library .gl-count { font: inherit; font-variant-numeric: tabular-nums; }
@@ -210,12 +209,11 @@ body.app .gl-compare .comparison-table { margin-bottom: 16px; }
   body.app .gl-revealed .gl-fact-tick path { animation: gl-tick 800ms ease backwards; stroke-dasharray: 1; }
   body.app .gl-marquee-control { display: flex; align-items: center; gap: 10px; width: fit-content; padding: 10px 0; margin-bottom: 16px; font-size: .875rem; color: #c0d5d8; cursor: pointer; }
   body.app .gl-marquee-control input { width: 18px; height: 18px; accent-color: #93d5db; }
-  body.app .gl-marquee { overflow-x: auto; scrollbar-width: thin; scrollbar-color: #456068 #102b32; }
+  body.app .gl-marquee { overflow: hidden; }
   body.app .gl-marquee-track { display: flex; width: max-content; animation: gl-marquee 60s linear infinite; }
   body.app .gl-marquee .gl-roster { display: grid; grid-template-columns: repeat(11, clamp(150px, 18vw, 210px)); flex: none; gap: 0; padding: 0 0 20px; }
   body.app .gl-marquee .gl-roster li { padding-inline: 8px; }
   body.app .gl-marquee:hover .gl-marquee-track,
-  body.app .gl-marquee:focus-within .gl-marquee-track,
   body.app .gl-companions .wrap:has(#pause-companions:checked) .gl-marquee-track { animation-play-state: paused; }
   body.app .store-btn { position: relative; overflow: hidden; isolation: isolate; transition: transform 350ms var(--ease); }
   body.app .store-btn::after { content: ''; position: absolute; pointer-events: none; inset: -40% -50%; background: linear-gradient(110deg, transparent 40%, #ffffff30 50%, transparent 60%); transform: translateX(-100%); }
@@ -241,3 +239,7 @@ body.app .gl-compare .comparison-table { margin-bottom: 16px; }
   body.app *, body.app *::before, body.app *::after { animation: none !important; transition: none !important; }
   body.app .store-btn:active { transform: none; }
 }
+
+/* Nothing may widen the page on a phone. */
+body.app { overflow-x: clip; }
+body.app .gl-hero { overflow-x: clip; }
